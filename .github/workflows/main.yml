@@ -1,0 +1,13 @@
+name: Remote Execution Test
+
+on: [push] 
+
+jobs:
+  scientific-task:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4 
+
+      - name: Run Python Script
+        run: python3 hello.py 
